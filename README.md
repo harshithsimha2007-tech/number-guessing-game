@@ -17,3 +17,4 @@ Technologies Used
 - **Python 3**
 - **Colorama** (for colored terminal text)
 - **Random module**
+  
